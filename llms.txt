@@ -1,0 +1,30 @@
+# Tadaa Designs
+
+> Boutique web studio based in Miami, Florida. We design custom websites with concept, story and motion for speakers and experts, small businesses and nonprofits in the United States.
+
+## What we do
+- Signature: a full custom site with concept, scroll script, custom design and motion, speed, SEO and accessibility. From US$2,500.
+- Express: a one-page site with its own identity. From US$1,200.
+- Maintenance: monthly content updates, security, backups and direct support. From US$150 per month.
+- Every project is quoted on its scope. Payment: 50% to start, 50% before launch.
+
+## How we work
+1. We talk: your business, your audience and what the site needs to achieve.
+2. Concept and script: the core idea and how it unfolds, chapter by chapter.
+3. Design and motion: built to measure, with motion serving the story.
+4. Review and QA: rounds of feedback and a technical check of speed, accessibility and security.
+5. Launch: we go live, hand everything over and, if you like, keep it up to date.
+
+## Our standard
+Before launch every site is checked against Google's Core Web Vitals (LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1), a Lighthouse score of 90+ and WCAG 2.2 AA accessibility.
+
+## Founders
+- Jacky Alvo, Co-founder and Creative Director: twenty years creating brand experiences, concepts, storytelling and brand building.
+- Fernando Duprat, Managing Partner: leads every client from the first call to launch day.
+
+## Contact
+- [Email](mailto:hello@tadaadesigns.com): hello@tadaadesigns.com
+- [WhatsApp](https://wa.me/14152838322): +1 (415) 283-8322
+- [Instagram](https://www.instagram.com/tadaa.designs/): @tadaa.designs
+- [Website](https://www.tadaadesigns.com/)
+- [Privacy Policy](https://www.tadaadesigns.com/privacy.html)
