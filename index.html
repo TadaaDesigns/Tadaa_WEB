@@ -287,8 +287,8 @@ ul,ol{list-style:none}
 .swipe span{margin-left:auto}
 
 /* ---------- 3 · work ---------- */
-.s-cow iframe{position:absolute;left:0;top:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(.48611);pointer-events:none;background:#0C1118}
-.m .s-cow iframe{height:810px;transform:scale(.24028)}
+.s-cow a{position:absolute;inset:0;display:block}
+.s-cow img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .work{display:grid;grid-template-columns:700px minmax(0,1fr);gap:48px;margin-top:34px;align-items:start}
 .m .work{display:block;margin-top:18px}
 .m .browser{border-radius:12px}
@@ -1177,16 +1177,9 @@ html.read,.read body{height:auto;overflow:visible;overscroll-behavior:auto}
     <div class="work">
       <div class="work-view" data-a="pop" style="--d:4">
         <div class="browser">
-          <div class="bbar"><i></i><i></i><i></i><span class="url" id="url">thecow-web-preview.netlify.app</span><a class="live-link" id="liveLink" href="https://thecow-web-preview.netlify.app" target="_blank" rel="noopener"><span>Visit site</span> <span aria-hidden="true">↗</span></a></div>
+          <div class="bbar"><i></i><i></i><i></i><span class="url" id="url">www.thecowcompany.com</span><a class="live-link" id="liveLink" href="https://www.thecowcompany.com" target="_blank" rel="noopener"><span>Visit site</span> <span aria-hidden="true">↗</span></a></div>
           <div class="screen" aria-hidden="true">
-            <div class="scr s-cow on" data-k="cow"><iframe id="cowFrame" title="The Cow Company website" tabindex="-1" aria-hidden="true"></iframe></div>
-            <div class="scr s-fer" data-k="fer"><div class="long">
-              <div class="m-nav"><b>FERNANDO DUPRAT</b><i></i><i></i></div>
-              <div class="m-hero"><span class="ring"></span><p class="m-big">Curiosity,<br><span>produced.</span></p><i class="sk sm w40"></i></div>
-              <div class="m-split"><i class="ph"></i><div><i class="sk w70"></i><i class="sk sm w90"></i><i class="sk sm w80"></i><i class="sk sm w60"></i></div></div>
-              <div class="m-grid3"><i></i><i></i><i></i></div>
-              <div class="m-foot"><p class="m-mid">Let’s talk.</p><span class="m-btn">hello@</span></div>
-            </div></div>
+            <div class="scr s-cow on" data-k="cow"><a href="https://www.thecowcompany.com" target="_blank" rel="noopener" tabindex="-1"><img src="img/cow-preview.webp" alt="" width="1235" height="772" decoding="async"></a></div>
             <div class="scr s-npo" data-k="npo"><div class="long">
               <div class="m-nav"><b>FOUNDATION</b><i></i><i></i><i></i></div>
               <div class="m-hero"><p class="m-big">Every wave<br>counts.</p><span class="m-btn">Join us</span>
@@ -1214,9 +1207,8 @@ html.read,.read body{height:auto;overflow:visible;overscroll-behavior:auto}
       <div>
         <div class="w-list" data-a="right" style="--d:5">
           <button class="w-row on" type="button" data-k="cow" aria-pressed="true"><span class="w-i">01</span><span class="w-n">The Cow Company</span><span class="w-m">Cinematic experience · Chile</span><span class="chip live">In development</span><span class="bar" aria-hidden="true"><i></i></span></button>
-          <button class="w-row" type="button" data-k="fer" aria-pressed="false"><span class="w-i">02</span><span class="w-n">Fernando Duprat</span><span class="w-m">Personal brand · Miami</span><span class="chip live">In production</span><span class="bar" aria-hidden="true"><i></i></span></button>
-          <button class="w-row" type="button" data-k="npo" aria-pressed="false"><span class="w-i">03</span><span class="w-n">A foundation in Miami</span><span class="w-m">Nonprofit · Miami</span><span class="chip live">In production</span><span class="bar" aria-hidden="true"><i></i></span></button>
-          <button class="w-row" type="button" data-k="mar" aria-pressed="false"><span class="w-i">04</span><span class="w-n">Marcos Alvo</span><span class="w-m">Illustrated story · Chile</span><span class="chip">Coming soon</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button class="w-row" type="button" data-k="npo" aria-pressed="false"><span class="w-i">02</span><span class="w-n">A foundation in Miami</span><span class="w-m">Nonprofit · Miami</span><span class="chip live">In production</span><span class="bar" aria-hidden="true"><i></i></span></button>
+          <button class="w-row" type="button" data-k="mar" aria-pressed="false"><span class="w-i">03</span><span class="w-n">Marcos Alvo</span><span class="w-m">Illustrated story · Chile</span><span class="chip">Coming soon</span><span class="bar" aria-hidden="true"><i></i></span></button>
         </div>
       </div>
     </div>
@@ -1477,7 +1469,7 @@ html.read,.read body{height:auto;overflow:visible;overscroll-behavior:auto}
 
   /* ---------- work frame ---------- */
   var curScr = 'cow', autoScr = null, userPicked = false;
-  var URLS = {cow:'thecow-web-preview.netlify.app', fer:'tadaadesigns.com/work/fernando-duprat', npo:'tadaadesigns.com/work/miami-foundation', mar:'tadaadesigns.com/work/marcos-alvo'}, ORDER = ['cow','fer','npo','mar'];
+  var URLS = {cow:'www.thecowcompany.com', npo:'tadaadesigns.com/work/miami-foundation', mar:'tadaadesigns.com/work/marcos-alvo'}, ORDER = ['cow','npo','mar'];
   function setScr(k){
     if (k === curScr) return; curScr = k;
     $$('.scr').forEach(function(s){ s.classList.toggle('on', s.getAttribute('data-k') === k); });
@@ -1840,7 +1832,7 @@ html.read,.read body{height:auto;overflow:visible;overscroll-behavior:auto}
     slides[i].classList.add('on');
     if (ids[i] === 'intro') lightManifesto(true);
     if (ids[i] === 'standard') countUp();
-    if (ids[i] === 'work'){ workAuto(true); var cf = document.getElementById('cowFrame'); if (cf && !cf.src) cf.src = 'https://thecow-web-preview.netlify.app/'; }
+    if (ids[i] === 'work'){ workAuto(true); }
     if (ids[i] === 'social') phoneAuto(true);
   }
   function leave(i){

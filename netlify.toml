@@ -5,7 +5,7 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-55CPU9oYQ37JC76GRUWeMu9jdMo3z/pU+tRAY+2sOHY=' 'sha256-rymzlFkjdQuAt7WD7UAmJlZ2LcPlyng0NvcE8GtW9cw=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://thecow-web-preview.netlify.app https://thecowcompany.com https://www.thecowcompany.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-55CPU9oYQ37JC76GRUWeMu9jdMo3z/pU+tRAY+2sOHY=' 'sha256-VS2jJmTEtEJvWJDzaxXKibLBtMN73lIcyHJoe7TnBlY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://thecow-web-preview.netlify.app https://thecowcompany.com https://www.thecowcompany.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
